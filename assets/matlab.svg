@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 24" width="96" height="24" role="img" aria-labelledby="t d">
+<title id="t">MATLAB</title><desc id="d"></desc>
+<g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif"><rect x="0" y="0" width="96" height="24" rx="5" fill="#a25331" /><path d="M5 0H27V24H5Q0 24 0 19V5Q0 0 5 0Z" fill="#2a3545" /><g transform="translate(3.5,2)"><path d="M1 12 6 9 12 2 10 10 7 14Z" fill="#7cd4ed" /><path d="M1 12 8 10 12 2 17.8 17.4 10.4 12 6.7 14.8Z" fill="#ffbb75" /><path d="M9 10 12 2 17.8 17.4Z" fill="#fc7d43" /></g><text x="61.5" y="16.6" font-size="13" fill="white" font-weight="600" text-anchor="middle">MATLAB</text></g></svg>

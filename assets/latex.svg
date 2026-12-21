@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 79 24" width="79" height="24" role="img" aria-labelledby="t d">
+<title id="t">LaTeX</title><desc id="d"></desc>
+<g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif"><rect x="0" y="0" width="79" height="24" rx="5" fill="#685390" /><path d="M5 0H27V24H5Q0 24 0 19V5Q0 0 5 0Z" fill="#2a3545" /><g transform="translate(3.5,2)"><path d="M15.5 6V3.5H4.5l6 6.5-6 6.5h11V14" stroke="#e1d4ff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="53.0" y="16.6" font-size="13" fill="white" font-weight="600" text-anchor="middle">LaTeX</text></g></svg>
